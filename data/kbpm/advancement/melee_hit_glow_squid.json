@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "hit_glow_squid": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": "kbpm:is_glow_squid",
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kbpm:entity_modifications/on_melee_glow_squid"
+  }
+}

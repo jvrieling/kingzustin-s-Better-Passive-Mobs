@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "feed_squid": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": "kbpm:is_feed_interaction",
+        "item": {
+          "items": [
+            "minecraft:amethyst_shard"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kbpm:entity_modifications/glow_squid_feed"
+  }
+}

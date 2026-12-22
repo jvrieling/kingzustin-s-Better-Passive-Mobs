@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "min_format": 1,
+    "max_format": 999,
+    "supported_formats": {
+        "min_inclusive": 1,
+        "max_inclusive": 999
+    },
+    "description": "Kingzustin's Better Passive Mobs"
+  }
+}
