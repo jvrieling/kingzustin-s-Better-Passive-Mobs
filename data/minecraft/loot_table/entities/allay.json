@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "minecraft:entities/allay",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "minecraft:amethyst_shard",
+          "modifier": [
+            {
+              "type": "set_count",
+              "count": {
+                "min": 0,
+                "max": 1,
+                "type": "uniform"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "minecraft:entities/happy_ghast",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "minecraft:snowball",
+          "modifier": [
+            {
+              "type": "set_count",
+              "count": {
+                "min": 2,
+                "max": 6,
+                "type": "uniform"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
